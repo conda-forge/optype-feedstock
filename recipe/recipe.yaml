@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: optype
-  version: "0.20.0"
+  version: "0.20.1"
   python_min: "3.12"
   numpy_min: "2.0"
   numpy_max: "2.8"
@@ -13,7 +13,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 6b4db663c10a503564f9a6d68e770c3abaf446cbb1c8fe8288bdede36ab35a74
+  sha256: 12057464110118b0dfcf7a98987a6abcecb1d7fda8f1bc2643db7355b2ba0531
 
 build:
   number: 0
